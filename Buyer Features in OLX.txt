@@ -1,0 +1,67 @@
+Buyer Features in OLX
+
+1. Product Search and Discovery
+-Search Bar: Search for products or services using keywords.
+-Category Browsing: Explore listings through predefined categories (e.g., Cars, Bikes, Electronics, Jobs).
+-Location Filter: Narrow down searches based on cities or regions.
+-Advanced Filters:
+-Filter by price range, brand, popular searches, and more.
+-Sort listings by relevance, newest, or price.
+
+2. Listings View
+-Product Cards:
+-Quick overview of price, product details, and seller location.
+-High-quality images for better product assessment.
+-Detailed Product Page:
+-View detailed descriptions, multiple images, and additional information like specifications and features.
+
+3. Contacting Sellers
+-Chat with Seller:
+-Use an inbuilt chat feature to ask questions or negotiate prices.
+-Call Now:
+-Directly call sellers (if the number is shared).
+-Email Contact:
+-Email the seller for more formal communication.
+
+4. Saved/Favorite Listings
+-Wishlist:
+-Save listings for future reference.
+-Easily access favorite ads from the user dashboard.
+
+5. Recommendations
+-Similar Ads:
+-Suggested ads based on the product being viewed.
+
+6. Buyer Dashboard
+-Manage Saved Ads:
+-View and organize saved or favorited ads.
+-Chat History:
+-Keep track of conversations with sellers.
+
+Seller Features
+
+1. Posting Ads
+-Post Free Ads:
+-Easily create a new listing by providing details like title, description, category, and price.
+-Image Upload:
+-Add multiple images for better product presentation.
+-Location Input:
+-Specify the location to target local buyers.
+-Condition and Details:
+-Specify the product's condition, specifications, and pricing.
+
+2. Ad Management
+-Manage My Ads:
+-View, edit, or delete ads.
+
+3. Seller Communication Tools
+-Chat with Buyers:
+-Respond to buyer inquiries through the inbuilt chat feature.
+-Call Logs:
+-Track incoming calls or missed calls from interested buyers.
+-Email Notifications:
+-Receive notifications about buyer messages or inquiries.
+
+4. Seller Safety Features
+-Privacy Settings:
+-Control what contact information is visible to buyers.

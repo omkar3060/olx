@@ -1,0 +1,95 @@
+key parameters and entities that need to be stored in DB:
+
+1. User Table
+-Stores user details.
+
+-user_id (Primary Key)
+-full_name
+-email (Unique)
+-password
+-phone_number
+-profile_picture_url
+-address
+-city
+-state
+-country
+-zip_code
+-created_at
+-updated_at
+-is_verified (Boolean)
+
+2. Category Table
+-Defines product categories.
+
+-category_id (Primary Key)
+-category_name
+-parent_category_id (for sub-categories)
+
+3. Product/Ad Table
+-Stores product details posted by users.
+
+-product_id (Primary Key)
+-user_id (Foreign Key → User)
+-title
+-description
+-category_id (Foreign Key → Category)
+-price
+-condition (New, Used, etc.)
+-location
+-status (Available, Sold, Inactive)
+-created_at
+-updated_at
+
+4. Product Images Table
+-Stores multiple images for each product.
+
+-image_id (Primary Key)
+-product_id (Foreign Key → Product)
+-image
+-uploaded_at
+
+5. Favorites Table
+-Tracks products that users have liked or saved.
+
+-favorite_id (Primary Key)
+-user_id (Foreign Key → User)
+-product_id (Foreign Key → Product)
+-created_at
+
+6. Messages Table
+-Stores conversations between buyers and sellers.
+
+-message_id (Primary Key)
+-sender_id (Foreign Key → User)
+-receiver_id (Foreign Key → User)
+-product_id (Foreign Key → Product)
+-message_content
+-is_read (Boolean)
+-sent_at
+
+7. Transaction Table 
+-Tracks sales or payments.
+
+-transaction_id (Primary Key)
+-buyer_id (Foreign Key → User)
+-seller_id (Foreign Key → User)
+-product_id (Foreign Key → Product)
+-amount
+-payment_status (Pending, Completed)
+-payment_method
+-transaction_date
+
+8. Reports Table (For reporting inappropriate ads)
+-report_id (Primary Key)
+-reporter_id (Foreign Key → User)
+-reported_product_id (Foreign Key → Product)
+-reason
+-status (Pending, Resolved)
+-reported_at
+
+9. Notification Table (Optional for in-app notifications)
+-notification_id (Primary Key)
+-user_id (Foreign Key → User)
+-content
+-is_read (Boolean)
+-created_at

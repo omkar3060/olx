@@ -1,0 +1,56 @@
+Primary components of OLX:
+
+1. Navigation Bar
+-Search bar: Allows users to search for products or services using keywords.
+-Category dropdown/menu: Offers options to filter by product categories (e.g., Vehicles, Electronics, Real Estate, Jobs, Services).
+-Location filter: Lets users specify their city or region for localized results.
+-Language toggle: Allows switching between languages (e.g., English, Hindi).
+-User account options: Includes options for login, signup, and managing user profiles.
+-A notification panel to show missed notifications.
+
+2. Homepage Features
+-Top categories: Displays frequently searched or popular categories (e.g., Cars, Bikes, Mobile Phones, etc.).
+-Featured listings: Highlights premium or promoted ads at the top.
+-Ad placement CTA: A button like "Post Your Ad" to allow users to post their listings.
+
+3. Listings Section
+-Search results page:
+-Displays a list of ads based on the selected filters and keywords.
+-Each listing includes:
+Product image
+Title and brief description
+Price
+Location and time of posting
+-Filters and sorting:
+Filters for price range, condition (new/used), brand, model, budget, number of owners etc.
+Sorting options (e.g., relevance, latest ads, lowest price).
+
+4. Product/Ad Details Page
+-Product information:
+-Detailed description of the product or service.
+-Photos of the product.
+-Price.
+-Location map.
+-Seller details:
+Seller name and contact information (e.g., phone or chat).
+-Call-to-action:
+"Chat with Seller" or "Call Now" buttons.(only allowed if we are logged in)
+Share options (e.g., WhatsApp, email).
+
+5. User Profile Dashboard
+-My Ads: Shows all the ads posted by the user.
+-Saved ads: A collection of ads the user has marked as favorites.
+-Account settings: Allows users to update their profile, manage privacy settings, and logout.
+
+6. Post Ad Page
+-A form that allows users to:
+Upload images.
+Enter product details (title, description, category, condition, price).
+Specify location.
+
+7. Help & Support
+-FAQs: Information on how to use the platform, report issues, and post ads.
+
+8. Footer
+-Quick links: Links other websites
+-copyright info
